@@ -17,18 +17,18 @@ echo "<table border='1'>
 ";
 
 foreach($users as $user) {
-
-    echo sprintf("<tr>
-                      <td>%s</td>
-                      <td>%s</td>
-                      <td>%s</td>
-                      <td>
-                           <a href='#'>Editar</a>
-                           <a href='#'>Excluir</a>
-                      </td>
-                   </tr>",
-        $user->id, $user->name, $user->email);
-
+    echo "<tr>
+            <td>{$user->id}</td>
+            <td>{$user->name}</td>
+            <td>{$user->email}</td>
+            <td>
+                <a href='#'>Editar</a>
+                <a href='delete_user.php?id={$user->id}'
+                    onclick=\"return confirm('Tem certeza que deseja excluir o usuário \'{$user->name}\'?')\">
+                    Excluir
+                </a>
+              </td>
+           </tr>";
 }
 
 echo "</table>";
