@@ -1,4 +1,14 @@
 # Teste de conhecimentos PHP + Banco de dados
+
+##### Resultado
+<img width="1741" height="471" alt="image" src="https://github.com/user-attachments/assets/1cabeaee-9b7c-4e39-a64f-aa6a13d1406e" />
+
+<img width="867" height="545" alt="image" src="https://github.com/user-attachments/assets/dad0b08c-adbf-402c-bd6e-8e7b5d90663c" />
+
+<img width="867" height="551" alt="image" src="https://github.com/user-attachments/assets/4717aa29-dab2-4796-b63b-52d583ba6418" />
+
+
+
 ##### Objetivo
 Criar um Crud simples, totalmente desenvolvido em PHP, sem a utilização de frameworks, onde será possível Criar/Editar/Excluir/Listar usuários. O sistema também deve possuir a possibilidade de vincular/desvincular várias cores ao usuário.
 
