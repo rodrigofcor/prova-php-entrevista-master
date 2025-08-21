@@ -18,14 +18,13 @@ echo "
         </tr>
 ";
 
-
 foreach($users as $user) {
     echo "<tr>
             <td>{$user->id}</td>
             <td>{$user->name}</td>
             <td>{$user->email}</td>
             <td>
-                <a href='#'>Editar</a>
+                <a href='edit_user.php?id={$user->id}'>Editar</a>
                 <a href='delete_user.php?id={$user->id}'
                     onclick=\"return confirm('Tem certeza que deseja excluir o usuário \'{$user->name}\'?')\">
                     Excluir
