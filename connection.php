@@ -34,4 +34,25 @@ class Connection {
     {
         return $this->getConnection()->prepare($sql);
     }
+
+    public function lastInsertId(): string
+    {
+        return $this->getConnection()->lastInsertId();
+    }
+
+    public function updateUserColors(int $userId, array $colorIds): void
+    {
+        $stmt = $this->prepare("DELETE FROM user_colors WHERE user_id = ?");
+        $stmt->execute([$userId]);
+
+        if (!empty($colorIds)) {
+            $stmt = $this->prepare("INSERT INTO user_colors (user_id, color_id) VALUES (?, ?)");
+
+            foreach ($colorIds as $colorId) {
+                if (is_numeric($colorId)) {
+                    $stmt->execute([$userId, $colorId]);
+                }
+            }
+        }
+    }
 }
