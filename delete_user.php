@@ -9,9 +9,6 @@ if (isset($_GET['id'])) {
 
     $stmt = $connection->query("DELETE FROM users WHERE id = ?");
     $stmt->execute([$id]);
-
-    header("Location: index.php");
-    exit();
 } 
 
 header("Location: index.php");

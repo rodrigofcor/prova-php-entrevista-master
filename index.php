@@ -6,15 +6,18 @@ $connection = new Connection();
 
 $users = $connection->query("SELECT * FROM users");
 
-echo "<table border='1'>
+echo " 
+    <a href='create_user.php'>Novo usuário</a>
 
-    <tr>
-        <th>ID</th>    
-        <th>Nome</th>    
-        <th>Email</th>
-        <th>Ação</th>    
-    </tr>
+    <table border='1'>
+        <tr>
+            <th>ID</th>    
+            <th>Nome</th>    
+            <th>Email</th>
+            <th>Ação</th>    
+        </tr>
 ";
+
 
 foreach($users as $user) {
     echo "<tr>
@@ -28,7 +31,7 @@ foreach($users as $user) {
                     Excluir
                 </a>
               </td>
-           </tr>";
+            </tr>";
 }
 
 echo "</table>";

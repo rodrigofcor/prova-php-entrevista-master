@@ -29,4 +29,9 @@ class Connection {
 
         return $result;
     }
+
+    public function prepare($sql)
+    {
+        return $this->getConnection()->prepare($sql);
+    }
 }
